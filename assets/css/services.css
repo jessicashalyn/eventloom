@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(to right, #948B6E, #FAEBBA);
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #F7CD64;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-weight: 600;
+}
+
+.header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #000;
+}
+
+.header button {
+  background: #997A2E;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+/* SERVICES */
+.services-section {
+  padding: 50px;
+}
+
+.services-section h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.service-card {
+  margin-bottom: 30px;
+}
+
+.service-card h3 {
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #333;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+.footer {
+  background: #FFCC4D;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer-links a {
+  margin: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.social-icons i {
+  margin: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.social-icons i:hover {
+  transform: scale(1.2);
+}
+
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}

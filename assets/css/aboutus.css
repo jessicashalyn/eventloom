@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #FAEBBA, #948B6E);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: #F7CD64;
+}
+
+.navbar a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.active {
+  font-weight: bold;
+}
+
+/* SECTION */
+.about-section {
+  padding: 50px;
+}
+
+.about-section h1 {
+  margin-bottom: 10px;
+}
+
+/* BOX */
+.box {
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 10px;
+  background: linear-gradient(to right, #FAEBBA, #948B6E);
+  border: 1px solid #ddd;
+}
+
+/* TEAM */
+.team {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.member {
+  text-align: center;
+}
+
+.member img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* WHY */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.cta {
+  text-align: center;
+  margin: 40px 0;
+}
+.btn-primary {
+  background: linear-gradient(to right, #FFCC4D, #997A2E);
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* FOOTER */
+.footer {
+  background: #F7CD64;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer-links,
+.footer-extra {
+  margin: 10px 0;
+}
+
+.footer a {
+  margin: 0 10px;
+  color: black;
+  text-decoration: none;
+}
+
+.social-icons i {
+  margin: 10px;
+}
+
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}

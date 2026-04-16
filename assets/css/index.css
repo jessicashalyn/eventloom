@@ -1,0 +1,152 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* BODY */
+body {
+  background: linear-gradient(to right, #FAEBBA, #948B6E);
+  color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #F7CD64;
+}
+
+.navbar a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* HERO */
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content {
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 25px;
+  border-radius: 10px;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: linear-gradient(to right, #FFCC4D, #997A2E);
+  border: none;
+  padding: 10px 15px;
+  margin: 10px;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn-secondary {
+  background: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* SECTIONS */
+.section {
+  padding: 50px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* CARD */
+.card {
+  padding: 20px;
+  border-radius: 10px;
+  background: linear-gradient(to right, #FAEBBA, #948B6E);
+  border: 1px solid #ddd;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 300px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 50px;
+}
+
+/* FOOTER */
+.footer {
+  background: #F7CD64;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer-links,
+.footer-extra {
+  margin: 10px 0;
+}
+
+.footer a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+/* SOCIAL ICONS */
+.social-icons i {
+  margin: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.social-icons i:hover {
+  transform: scale(1.2);
+}
+
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}

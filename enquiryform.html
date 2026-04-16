@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Enquiry Form</title>
+  <link rel="stylesheet" href="assets/css/enquiryform.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">🎉 Make Events</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="services.html">Services</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="contactus.html">Contact</a>
+    <button onclick="goBooking()">Book Event</button>
+  </nav>
+</header>
+
+<!-- FORM -->
+<section class="form-section">
+  <h2>Enquiry Form</h2>
+
+  <form id="form">
+
+    <!-- CLIENT INFO -->
+    <h3>Client Information</h3>
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+
+    <!-- EVENT BASICS -->
+    <h3>Event Basics</h3>
+    <input type="text" name="event_type" placeholder="Event Type (Wedding, Corporate...)" required>
+    <input type="date" name="event_date" required>
+    <input type="number" name="guests" placeholder="Expected Guests">
+
+    <!-- LOCATION -->
+    <h3>Location</h3>
+    <input type="text" name="city" placeholder="City">
+    <input type="text" name="venue" placeholder="Venue Type">
+
+    <!-- SCOPE -->
+    <h3>Scope</h3>
+    <select name="budget">
+      <option value="">Select Budget</option>
+      <option>Below 50000</option>
+      <option>50000-100000</option>
+      <option>100000-200000</option>
+      <option>200000-500000</option>
+    </select>
+
+    <select name="services">
+      <option value="">Services Required</option>
+      <option>Full Planning</option>
+      <option>Design Only</option>
+      <option>Coordination Only</option>
+    </select>
+
+    <!-- REQUIREMENTS -->
+    <h3>Requirements</h3>
+    <textarea name="message" placeholder="Tell us your requirements..." required></textarea>
+
+    <button type="submit">Submit Enquiry</button>
+
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#">Events</a>
+    <a href="#">Services</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact</a>
+  </div>
+  <p>© 2024 Master Promote. All rights reserved.</p>
+</footer>
+
+<script src="assets/js/enquiryform.js"></script>
+
+</body>
+</html>

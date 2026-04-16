@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Event</title>
+  <link rel="stylesheet" href="assets/css/bookyourevent.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">🎉 Make Events</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="services.html">Services</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="bookyourevent.html" class="btn-primary">Book Event</a>
+  </nav>
+</header>
+
+<!-- FORM SECTION -->
+<section class="form-section">
+  <h2>Book Your Event</h2>
+  <p>Fill out the form below to book your event with us. We'll get back to you within 24 hours.</p>
+
+  <form id="bookingForm">
+    <label>Name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <label>Phone Number</label>
+    <input type="text" id="phone" placeholder="Enter your phone number" required>
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter your email" required>
+
+    <label>Event Type</label>
+    <input type="text" id="eventType" placeholder="Corporate Event">
+
+    <label>Event Date</label>
+    <input type="date" id="date">
+
+    <label>Location</label>
+    <input type="text" id="location" placeholder="Enter event location">
+
+    <label>Message/Requirements</label>
+    <textarea id="message" rows="4"></textarea>
+
+    <div class="btn-group">
+      <button type="submit" class="btn-primary">Submit Booking</button>
+      <button type="button" class="btn-secondary" id="callBtn">📞 Call for Instant Booking</button>
+    </div>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#">Events</a>
+    <a href="#">Services</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-extra">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms of Service</a>
+  </div>
+
+  <div class="social-icons">
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-facebook"></i>
+    <i class="fab fa-twitter"></i>
+  </div>
+
+  <p>© 2024 Master Promote. All rights reserved.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+<script src="assets/js/bookyourevent.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #FAEBBA, #948B6E);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: #F7CD64;
+}
+
+.navbar a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+/* FORM */
+.form-section {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(to right, #FAEBBA, #948B6E);
+  border-radius: 10px;
+}
+
+.form-section h2 {
+  margin-bottom: 10px;
+}
+
+.form-section p {
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #999;
+  border-radius: 5px;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: linear-gradient(to right, #FFCC4D, #997A2E);
+  border: none;
+  padding: 10px;
+  color: white;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #ddd;
+  border: none;
+  padding: 10px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background: #F7CD64;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.social-icons i {
+  margin: 10px;
+  cursor: pointer;
+}
+
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}
